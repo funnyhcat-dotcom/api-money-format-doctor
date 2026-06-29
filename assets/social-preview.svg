@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">api-money-format-doctor</title>
+  <desc id="desc">CLI checker for API money and currency documentation quality</desc>
+  <rect width="1200" height="630" fill="#052e16"/>
+  <circle cx="1040" cy="120" r="210" fill="#22c55e" opacity="0.25"/>
+  <circle cx="145" cy="520" r="230" fill="#eab308" opacity="0.18"/>
+  <text x="80" y="165" fill="#86efac" font-family="Arial, Helvetica, sans-serif" font-size="32" font-weight="700">zero-dependency CLI</text>
+  <text x="80" y="260" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="800">api-money-format-doctor</text>
+  <text x="84" y="340" fill="#dcfce7" font-family="Arial, Helvetica, sans-serif" font-size="32">Audit cents, currency, precision, rounding, refunds, tax, and FX docs</text>
+  <rect x="80" y="415" width="940" height="86" rx="18" fill="#111827" stroke="#14532d"/>
+  <text x="116" y="469" fill="#fde68a" font-family="Menlo, Consolas, monospace" font-size="30">npx api-money-format-doctor docs/money.md</text>
+</svg>

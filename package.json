@@ -1,0 +1,21 @@
+{
+  "name": "api-money-format-doctor",
+  "version": "0.1.0",
+  "description": "CLI checker for API money and currency field documentation quality.",
+  "type": "module",
+  "bin": {
+    "api-money-format-doctor": "bin/api-money-format-doctor.js"
+  },
+  "scripts": {
+    "check": "node --test && node bin/api-money-format-doctor.js examples/good.md --min-score 90 && node bin/api-money-format-doctor.js examples/bad.md --min-score 90 --expect-fail",
+    "test": "node --test"
+  },
+  "keywords": ["api", "money", "currency", "payments", "developer-experience", "documentation", "cli"],
+  "author": "funnyhcat-dotcom",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "files": ["bin/", "src/", "examples/", "docs/", "assets/", "README.md", "LICENSE", "CHANGELOG.md"],
+  "repository": { "type": "git", "url": "git+https://github.com/funnyhcat-dotcom/api-money-format-doctor.git" },
+  "bugs": { "url": "https://github.com/funnyhcat-dotcom/api-money-format-doctor/issues" },
+  "homepage": "https://github.com/funnyhcat-dotcom/api-money-format-doctor#readme"
+}
